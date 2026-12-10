@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "85857437748",
+    "project_id": "alif-a13ff",
+    "storage_bucket": "alif-a13ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85857437748:android:031de25bc877bfc03ba261",
+        "android_client_info": {
+          "package_name": "com.alif.app.alif"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "85857437748-d44lsjlmoklnc0ofk55brcsag30h6phb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.alif.app.alif",
+            "certificate_hash": "ec4a635be5c2fff3c772b6e9a669ed3d14a8af63"
+          }
+        },
+        {
+          "client_id": "85857437748-mkthavk8niq1nujdq7ambn3npam3kr93.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBX_3gZoDKccPflpoLY1faGcAS03T1SfE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "85857437748-mkthavk8niq1nujdq7ambn3npam3kr93.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
