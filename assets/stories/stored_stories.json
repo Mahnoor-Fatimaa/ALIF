@@ -1,0 +1,45 @@
+{
+  "_comment": "Team-written, pre-validated stories served when AI generation is not possible (SRS FR28.1). Text and questions are taken verbatim from the Stitch designs alif_ai_story_reader_1 and alif_story_quiz_1. Scene images are the files the Stitch reader originally referenced (data-stitch-original-script). These stories are never presented as AI-generated. Approved deviations from Stitch (Phase 6, grammar of two wrong-answer options): 'نیلا گیند' -> 'نیلی گیند' (گیند is feminine) and 'ہرا پتہ' -> 'ہرا پتا' (leaf, not address).",
+  "stories": [
+    {
+      "id": "stored-parrot-yellow-journey",
+      "title": "طوطے کا پیلا سفر",
+      "options": { "character": "parrot", "color": "yellow", "theme": "adventure" },
+      "scenes": [
+        {
+          "text": "ایک دن ننھا ہرا طوطا پیلے باغ میں اُڑتا ہوا آیا۔ ہر طرف سنہرے پھول کھلے تھے۔",
+          "image": "assets/images/modules/card_stories.jpg"
+        },
+        {
+          "text": "باغ میں اُسے ایک پیارا خرگوش ملا جو میٹھے سیب ڈھونڈ رہا تھا۔",
+          "image": "assets/images/avatars/parrot_happy.jpg"
+        },
+        {
+          "text": "دونوں نے مل کر گیت گایا اور پیلے درختوں کے نیچے خوب کھیلا۔",
+          "image": "assets/images/avatars/parrot_love.jpg"
+        },
+        {
+          "text": "شام کو طوطا خوشی خوشی اپنے گھونسلے میں واپس اُڑ گیا۔",
+          "image": "assets/images/avatars/parrot_excited.jpg"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "طوطا کس رنگ کے باغ میں گیا؟",
+          "options": ["پیلے باغ میں", "نیلے سمندر میں", "لال پہاڑ پر", "کالے جنگل میں"],
+          "correctIndex": 0
+        },
+        {
+          "prompt": "باغ میں طوطے کو کون ملا؟",
+          "options": ["ہاتھی", "خرگوش", "شیر", "بندر"],
+          "correctIndex": 1
+        },
+        {
+          "prompt": "خرگوش کیا ڈھونڈ رہا تھا؟",
+          "options": ["میٹھے سیب", "پیلے پھول", "نیلی گیند", "ہرا پتا"],
+          "correctIndex": 0
+        }
+      ]
+    }
+  ]
+}

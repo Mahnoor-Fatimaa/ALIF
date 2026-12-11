@@ -11,6 +11,15 @@ import '../../screens/parental_gate/parental_gate_screen.dart';
 import '../../screens/profiles/add_child_screen.dart';
 import '../../screens/profiles/choose_child_screen.dart';
 import '../../screens/splash/splash_screen.dart';
+import '../../models/stories/story_request.dart';
+import '../../screens/stories/create_story_screen.dart';
+import '../../screens/stories/generating_story_screen.dart';
+import '../../screens/stories/saved_stories_screen.dart';
+import '../../screens/stories/stories_home_screen.dart';
+import '../../screens/stories/story_history_screen.dart';
+import '../../screens/stories/story_player_screen.dart';
+import '../../screens/stories/story_quiz_screen.dart';
+import '../../screens/stories/story_reader_screen.dart';
 import '../../screens/welcome/intro_screen.dart';
 import '../../screens/welcome/welcome_back_screen.dart';
 import '../../state/session_controller.dart';
@@ -69,6 +78,15 @@ class AppRouter {
       AppRoutes.editChild => EditChildScreen(childId: args as String),
       AppRoutes.customizeAvatar =>
         CustomizeAvatarScreen(childId: args as String),
+      AppRoutes.stories => const StoriesHomeScreen(),
+      AppRoutes.savedStories => const SavedStoriesScreen(),
+      AppRoutes.storyPlayer => StoryPlayerScreen(storyId: args as String),
+      AppRoutes.createStory => const CreateStoryScreen(),
+      AppRoutes.generatingStory =>
+        GeneratingStoryScreen(request: args as StoryRequest),
+      AppRoutes.storyReader => StoryReaderScreen(storyId: args as String),
+      AppRoutes.storyHistory => const StoryHistoryScreen(),
+      AppRoutes.storyQuiz => StoryQuizScreen(storyId: args as String),
       _ => const SplashScreen(),
     };
 

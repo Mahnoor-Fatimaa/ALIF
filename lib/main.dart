@@ -7,6 +7,7 @@ import 'firebase_options.dart';
 import 'services/app_prefs.dart';
 import 'services/audio_service.dart';
 import 'services/demo/demo_backend.dart';
+import 'services/stories/stories_scope.dart';
 import 'state/session_controller.dart';
 
 Future<void> main() async {
@@ -28,5 +29,10 @@ Future<void> main() async {
   );
   await session.start();
 
-  runApp(AlifApp(session: session, audio: AudioService(prefs)));
+  // Module 6: story catalog and per-child story data kept on the device.
+  final stories = StoriesServices.local(await SharedPreferences.getInstance());
+
+  runApp(
+    AlifApp(session: session, audio: AudioService(prefs), stories: stories),
+  );
 }

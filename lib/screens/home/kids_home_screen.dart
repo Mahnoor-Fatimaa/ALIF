@@ -38,7 +38,15 @@ class _KidsHomeScreenState extends State<KidsHomeScreen> {
   bool _talked = false;
   bool _redirecting = false;
 
-  void _openModule(String name) => setState(() => _feedback = 'Opening $name...');
+  void _openModule(String name) {
+    // Module 6 (Stories & Poems) is built; the other modules still show
+    // "Opening …" until they are.
+    if (name == 'Stories') {
+      Navigator.of(context).pushNamed(AppRoutes.stories);
+      return;
+    }
+    setState(() => _feedback = 'Opening $name...');
+  }
 
   void _onTab(KidsTab tab) {
     switch (tab) {

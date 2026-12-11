@@ -1,0 +1,12 @@
+{
+  "_comment": "Module 6 Saved Stories catalog (SRS FR16.1). Titles come from the Stitch designs. An item plays only when its 'video' file is bundled under assets/stories/videos/. Until then the player shows 'coming soon'. Fill in 'video' (and 'thumbnail') when the team's reviewed story videos are ready.",
+  "version": 1,
+  "items": [
+    { "id": "chalak-tota", "title": "چالاک طوطا", "kind": "story", "durationSeconds": 180, "thumbnail": "assets/images/stories/clever_parrot.jpg", "video": null },
+    { "id": "nanha-sitara", "title": "ننھا ستارہ", "kind": "poem", "durationSeconds": 120, "thumbnail": "assets/images/stories/little_star.jpg", "video": null },
+    { "id": "khargosh-aur-seb", "title": "خرگوش اور سیب", "kind": "story", "durationSeconds": 240, "thumbnail": "assets/images/stories/rabbit_apple.jpg", "video": null },
+    { "id": "barish-ka-geet", "title": "بارش کا گیت", "kind": "poem", "durationSeconds": 120, "thumbnail": "assets/images/stories/rain_song.jpg", "video": null },
+    { "id": "bhalu-aur-shehad", "title": "بھالو اور شہد", "kind": "story", "durationSeconds": 180, "thumbnail": "assets/images/stories/bear.jpg", "video": null },
+    { "id": "chust-lomri", "title": "چُست لومڑی", "kind": "story", "durationSeconds": 180, "thumbnail": "assets/images/stories/fox.jpg", "video": null }
+  ]
+}

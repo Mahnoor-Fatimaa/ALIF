@@ -1,0 +1,12 @@
+Phase 6 emulator read of stored story data (emulator-5554, app restarted before the read), 2026-12-11
+Source: shared_prefs/FlutterSharedPreferences.xml via adb run-as; parsed by key storyHistory_*
+
+storyHistory_demo-sarah s17969431703841851xqyw8m bookmarked= True source= storedFallback
+   attempt {'takenAt': '2026-12-11T04:44:36.442111', 'total': 3, 'correctFirstTry': 2, 'source': 'stored'}
+   attempt {'takenAt': '2026-12-11T04:45:59.948853', 'total': 3, 'correctFirstTry': 3, 'source': 'stored'}
+   attempt {'takenAt': '2026-12-11T05:56:08.931715', 'total': 3, 'correctFirstTry': 2, 'source': 'stored'}
+   attempt {'takenAt': '2026-12-11T05:57:54.995823', 'total': 3, 'correctFirstTry': 3, 'source': 'stored'}
+
+Only one storyHistory_* key exists (Sarah). Zara has no story history.
+Attempts 1-2 are from Phase 5. Attempts 3-4 are Phase 6 journeys B (2/3, Q1 wrong first) and C (3/3).
+The quiz abandoned with one answer (journey D) saved nothing.

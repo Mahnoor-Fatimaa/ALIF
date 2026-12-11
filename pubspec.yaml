@@ -42,6 +42,7 @@ dependencies:
   flutter_tts: ^4.2.5
   audioplayers: ^6.8.1
   material_symbols_icons: ^4.2960.0
+  video_player: ^2.14.1
 
 dev_dependencies:
   flutter_test:
@@ -71,6 +72,10 @@ flutter:
     - assets/images/avatars/
     - assets/images/modules/
     - assets/sounds/
+    # Module 6 (Stories & Poems): story catalog, stored story and artwork.
+    - assets/stories/
+    - assets/stories/videos/
+    - assets/images/stories/
 
   fonts:
     - family: NotoNastaliqUrdu

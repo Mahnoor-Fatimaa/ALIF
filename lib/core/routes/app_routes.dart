@@ -44,6 +44,35 @@ abstract final class AppRoutes {
   /// Screen 16: customize avatar (parent-only). Argument: the child's id.
   static const customizeAvatar = '/parent/children/avatar';
 
+  // ── Module 6: Stories & Poems (child-facing) ─────────────────────────
+  /// Stories & Poems landing (Stitch `alif_stories_poems`).
+  static const stories = '/stories';
+
+  /// Saved Stories library (Stitch `alif_saved_stories`).
+  static const savedStories = '/stories/saved';
+
+  /// Story video player (Stitch `alif_story_video_player`).
+  /// Argument: the library item's id.
+  static const storyPlayer = '/stories/player';
+
+  /// Create AI Story (Stitch `alif_create_ai_story`).
+  static const createStory = '/stories/create';
+
+  /// Generating story (Stitch `alif_generating_story`).
+  /// Argument: a `StoryRequest`.
+  static const generatingStory = '/stories/generating';
+
+  /// Story reader (Stitch `alif_ai_story_reader_1`/`_2`).
+  /// Argument: the story's id in the selected child's history.
+  static const storyReader = '/stories/reader';
+
+  /// My Stories: the child's created stories (Stitch `alif_ai_story_history`).
+  static const storyHistory = '/stories/history';
+
+  /// Story quiz (Stitch `alif_story_quiz_1`/`_2`).
+  /// Argument: the story's id in the selected child's history.
+  static const storyQuiz = '/stories/quiz';
+
   /// Screens only a verified grown-up may open.
   static const parentOnly = {
     parentArea,
